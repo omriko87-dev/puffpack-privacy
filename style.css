@@ -1,0 +1,27 @@
+@font-face{font-family:"Fredoka";src:url(fonts/Fredoka.ttf) format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Varela Round";src:url(fonts/VarelaRound.ttf) format("truetype");font-display:swap}
+:root{--oat:#f3e7cf;--card:#efe0c2;--ink:#4a3426;--muted:#7a5e48;--stitch:#b89a6a;--rust:#b8432f;--berry:#c25a86;--gold:#c98a12;--moss:#6f8f45}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;color:var(--ink);font:17px/1.6 "Varela Round",system-ui,sans-serif;background:#7c9a55 url(img/quilt_meadow.png) repeat;background-size:384px;overflow-x:clip}
+main{max-width:780px;margin:0 auto;padding:28px 14px 48px}
+.felt{position:relative;background:var(--oat);border-radius:26px;padding:30px 30px 34px;box-shadow:0 5px 0 rgba(60,40,20,.35)}
+.felt::before{content:"";position:absolute;inset:9px;border:2.5px dashed var(--stitch);border-radius:19px;pointer-events:none}
+.hero{text-align:center;margin-bottom:22px}
+.puffs{display:flex;justify-content:center;gap:4px;margin:-6px 0 4px}
+.puffs img{width:clamp(72px,18vw,104px);height:auto;filter:drop-shadow(0 3px 0 rgba(60,40,20,.25))}
+.puffs img:nth-child(2){transform:translateY(-8px)}
+h1,h2{font-family:"Fredoka","Varela Round",sans-serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(32px,7vw,46px);margin:.1em 0 .15em;color:var(--rust)}
+.meta{color:var(--muted);font-size:.93rem;margin:0}
+.short{background:var(--card);border-radius:18px;padding:16px 20px;margin:22px 0 6px;position:relative}
+.short::before{content:"";position:absolute;inset:6px;border:2px dashed var(--stitch);border-radius:13px;pointer-events:none}
+.short strong{font-family:"Fredoka",sans-serif;font-weight:600;color:var(--moss);font-size:1.1rem}
+h2{display:inline-block;font-size:1.2rem;color:#fff;padding:6px 16px 7px;border-radius:12px;margin:1.6em 0 .5em;background:var(--c,var(--rust));box-shadow:0 3px 0 rgba(60,40,20,.25);outline:2px dashed rgba(255,255,255,.55);outline-offset:-5px}
+section:nth-of-type(3n+2) h2{--c:var(--berry)}
+section:nth-of-type(3n) h2{--c:var(--gold)}
+p{margin:.3em 0}
+a{color:var(--rust);font-weight:bold;overflow-wrap:anywhere}
+code{background:var(--card);padding:1px 6px;border-radius:6px;font-size:.9em}
+footer{text-align:center;margin-top:30px;color:var(--muted);font-size:.9rem}
+@media(max-width:520px){.felt{padding:24px 20px 28px}body{font-size:16px}}
