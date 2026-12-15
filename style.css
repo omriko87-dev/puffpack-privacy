@@ -25,3 +25,4 @@ a{color:var(--rust);font-weight:bold;overflow-wrap:anywhere}
 code{background:var(--card);padding:1px 6px;border-radius:6px;font-size:.9em}
 footer{text-align:center;margin-top:30px;color:var(--muted);font-size:.9rem}
 @media(max-width:520px){.felt{padding:24px 20px 28px}body{font-size:16px}}
+ul{margin:.4em 0;padding-inline-start:1.3em}li{margin:.3em 0}
